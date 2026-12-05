@@ -1,6 +1,7 @@
 # 💫 About Me:
-🔭 I’m currently working on<br>Building two educational mobile applications: Lingrow (a 1000-level learning app) and an app for the Faculty of Computers and Information, using Flutter and BLoC architecture.<br><br>👯 I’m looking to collaborate on<br>Flutter mobile projects that focus on clean architecture, state management, and scalable app structures.<br><br>🤝 I’m looking for help with<br>Improving advanced app performance, best practices for large JSON data handling, and enhancing UI/UX animations with Rive.<br><br>🌱 I’m currently learning<br>Advanced Flutter concepts, state management patterns, and completing Tharwat Samy’s Flutter course (90% done so far).<br><br>💬 Ask me about<br>Flutter, Dart, BLoC, Firebase, Git, mobile app structure, clean architecture, and building learning-based applications.<br><br>⚡ Fun fact<br>I love organizing my code as much as I love building apps — clean project structure makes me happier than a working feature 😄.
+Flutter developer, 2025 graduate of the Faculty of Computers and Information, Suez Canal University. I build cross-platform mobile apps with Flutter, Dart, BLoC/Cubit, Clean Architecture, Firebase and REST APIs. I led the team on my Excellent-rated graduation project (FCI Study Hub) and on a 1st-place ITI Flutter training project. Open to junior and internship roles, remote preferred.
 
+Contact: hussien1elmorsy@gmail.com | https://linkedin.com/in/hussainelmorsy1
 
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/hussien_elmorsy1) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/hussienelmorsy1) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/el.khalll) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/hussainelmorsy1) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:hussien1elmorsy@gmail.com) 
@@ -15,8 +16,6 @@
 ---
 [![](https://visitcount.itsvg.in/api?id=hussienelmorsy&icon=0&color=0)](https://visitcount.itsvg.in)
 
-  ## 💰 You can help me by Donating
-  [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/hussienelmorsy) [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/hussien47) 
 
   
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
