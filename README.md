@@ -4,7 +4,7 @@ Junior Flutter developer in Egypt, open to junior and internship roles, remote p
 
 I build cross-platform apps with Flutter and Dart. 2025 graduate of the Faculty of Computers and Information (Information Systems), Suez Canal University, and I led the team on my Excellent-rated graduation project. At the ITI Ismailia Flutter training I led a team of three, and our project took first place among all the teams in the course.
 
-[Portfolio](https://hussienelmorsy.github.io/) · [Email](mailto:hussien1elmorsy@gmail.com) · [LinkedIn](https://linkedin.com/in/hussainelmorsy1)
+[Portfolio](https://hussienelmorsy.github.io/) · [Email](mailto:hussien1elmorsy@gmail.com) · [LinkedIn](https://linkedin.com/in/hussainelmorsy1) · [CV](https://hussienelmorsy.github.io/cv.pdf)
 
 ## FCI Study Hub
 
